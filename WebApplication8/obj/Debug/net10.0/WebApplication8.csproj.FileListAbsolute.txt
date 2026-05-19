@@ -2046,3 +2046,4 @@ C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\
 C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\compressed\myh8ezncsq-{0}-33z6q9z31h-33z6q9z31h.gz
 C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\compressed\29es1omdrl-{0}-rszun4iext-rszun4iext.gz
 C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\compressed\9ydw0jpfv8-{0}-l5o0ocrnlv-l5o0ocrnlv.gz
+C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\WebApplication8.sourcelink.json

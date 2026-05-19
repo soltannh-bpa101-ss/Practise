@@ -1862,13 +1862,9 @@ wwwroot\assets\img\carousel-1.jpg
 wwwroot\assets\img\carousel-2.jpg
 wwwroot\assets\img\carousel-3.jpg
 wwwroot\assets\img\team-1.jpg
-wwwroot\assets\img\team-2.jpg
-wwwroot\assets\img\team-3.jpg
 wwwroot\assets\img\testimonial-1.jpg
 wwwroot\assets\img\testimonial-2.jpg
-wwwroot\assets\img\testimonial-3.jpg
 wwwroot\assets\img\testimonial-4.jpg
-wwwroot\assets\img\user.jpg
 wwwroot\assets\js\main.js
 wwwroot\assets\lib\animate\animate.css
 wwwroot\assets\lib\animate\animate.min.css
@@ -2041,6 +2037,10 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\uploads\members\team-2.jpg
+wwwroot\uploads\members\team-3.jpg
+wwwroot\uploads\members\testimonial-3.jpg
+wwwroot\uploads\members\user.jpg
 C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\wwwroot\assets\css\bootstrap.min.css
 C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\wwwroot\assets\css\style.css
 C:\Users\sasa123\source\repos\WebApplication8\WebApplication8\wwwroot\assets\js\main.js
