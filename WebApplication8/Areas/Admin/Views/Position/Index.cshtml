@@ -1,0 +1,62 @@
+﻿
+@using WebApplication8.Models
+@model List<Position>
+
+<div>
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Positions</h2>
+        <a asp-action="Add" class="btn btn-success">Add New Position</a>
+    </div>
+    
+    <table class="table table-bordered text-center">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Actions</th>
+                <th>Deleted Status</th> 
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Position position in Model)
+            {
+                <tr>
+                    <td>@position.Id</td>
+                    <td>@position.Name</td>
+                    
+                        @if (position.IsDeleted == false)
+                        {
+                            <td class="text-success">Active</td>
+                        }
+                        else
+                        {
+                            <td class="text-danger">Inactive</td>
+                        }
+                        <td>
+                            @{
+                                if (position.IsDeleted == false)
+                                {
+
+
+                                    <form asp-controller="Position" asp-action="Delete" asp-route-id="@position.Id">
+                                        <button type="submit" class="btn btn-danger">Delete</button>
+                                    </form>
+                            
+                                }
+                                else
+                                {
+                                    <form asp-controller="Position" asp-action="Restore" asp-route-id="@position.Id">
+                                        <button type="submit" class="btn btn-success">Restore</button>
+                                    </form>
+                                }
+                                    
+                            }
+
+                        </td>
+                        <td><a asp-controller="Position" asp-action="Update" asp-route-id="@position.Id" class="btn btn-warning">Update</a></td>
+                    
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -28,8 +28,8 @@ namespace WebApplication8.Areas.Admin.Controllers
 
         public IActionResult Add()
         {
-                
-                return View();
+            ViewBag.Positions = _context.Positions.ToList();
+            return View();
         }
         [HttpPost]
         public IActionResult Add(Member member)
@@ -44,13 +44,53 @@ namespace WebApplication8.Areas.Admin.Controllers
                 ModelState.AddModelError("ImageFile", "Image file must be maximum 2MB");
                 return View();
             }
-            member.ImageUrl = member.ImageFile.SaveImage("uploads/sliders", _env);
+            member.ImageUrl = member.ImageFile.SaveImage("uploads/members", _env);
 
             if (!ModelState.IsValid) return View();
             _context.Members.Add(member);
             _context.SaveChanges();
             return RedirectToAction(nameof(Index));
             
+        }
+
+        [HttpPost]
+        public IActionResult Delete(int id)
+        {
+            Member member = _context.Members.Find(id);
+            member.IsDeleted = true;
+            _context.SaveChanges();
+            return RedirectToAction(nameof(Index));
+        }
+
+        [HttpPost]
+        public IActionResult Restore(int id)
+        {
+            Member member = _context.Members.Find(id);
+            member.IsDeleted = false;
+            _context.SaveChanges();
+            return RedirectToAction(nameof(Index));
+        }
+
+       
+        
+        public IActionResult Update(int id)
+        {
+            ViewBag.Positions = _context.Positions.ToList();
+            Member member = _context.Members.Find(id);
+            return View(member);
+        }
+
+        
+        [HttpPost]
+        public IActionResult Update(Member member)
+        {
+            Member oldMember = _context.Members.Find(member.Id);
+            oldMember.Name = member.Name;
+            oldMember.Surname = member.Surname;
+            oldMember.PositionId = member.PositionId;
+            oldMember.ImageUrl = member.ImageUrl;
+            _context.SaveChanges();
+            return RedirectToAction(nameof(Index));
         }
     }
 }

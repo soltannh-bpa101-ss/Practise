@@ -1,0 +1,16 @@
+﻿@model WebApplication8.Models.Position
+
+<div>
+    <h2>
+        Add Position
+    </h2>
+    <form asp-controller="Position" asp-action="Add" method="post" enctype="multipart/form-data">
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input asp-for="@Model.Name " type="text" class="form-control" id="name" placeholder="Enter name">
+                <span asp-validation-for="@Model.Name" class="text-danger"></span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Add</button>
+        </form>
+    </div>
